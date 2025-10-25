@@ -1,0 +1,18 @@
+Nero Created 2025-10-25 06:18:27
+
+Level: 1
+EXP: 400
+Active Quests: The Awakening
+Description: Defend your home village from raiders.
+Reward: 200XP
+Status: Not Complete
+Quest ID: 0
+Chapter Number: 1
+The Final Trial
+Description: Defeat the corrupted king and restore peace.
+Reward: 1000XP
+Status: Not Complete
+Quest ID: 4
+Chapter Number: 5
+
+

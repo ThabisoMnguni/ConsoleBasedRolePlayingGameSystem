@@ -1,0 +1,5 @@
+Collect 5 Herbs|Gather healing herbs for the local healer.|50|Healing Potion|Easy
+The Blacksmith’s Request|Find rare ores from the nearby cave.|120|Steel Ingot|Medium
+Rescue the Lost Child|Search the forest for the missing boy.|100|Silver Ring|Medium
+The Thief’s Debt|Catch the thief who stole from the tavern.|150|Gold Coin|Hard
+A Miner’s Worry|Protect the miners from cave creatures.|200|Iron Shield|Hard

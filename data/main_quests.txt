@@ -1,0 +1,5 @@
+1|The Awakening|Defend your home village from raiders.|200|Iron Sword|1
+2|The Lost Heirloom|Recover the village elder’s stolen amulet.|300|Silver Amulet|2
+3|The Hidden Tomb|Explore the ancient ruins north of the valley.|400|Ancient Map|3
+4|Battle for the Kingdom|Lead the charge against the invading army.|600|Royal Banner|4
+5|The Final Trial|Defeat the corrupted king and restore peace.|1000|Crown of Valor|5
